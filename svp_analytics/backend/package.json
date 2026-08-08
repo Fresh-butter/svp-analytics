@@ -1,0 +1,35 @@
+{
+  "name": "svp-analytics-backend",
+  "version": "1.0.0",
+  "description": "SVP Partner Engagement Dashboard - Backend API",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "swagger": "node swagger.js",
+    "setup": "node scripts/setup.js",
+    "apply-sql": "node scripts/apply-sql.js",
+    "seed-admins-chapters": "node scripts/seed-admin-chapters.js",
+    "seed-dummy-data": "node scripts/seed-dummy-data.js"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.4.2",
+    "@prisma/client": "^7.4.2",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "jsonwebtoken": "^9.0.2",
+    "node-cron": "^4.2.1",
+    "node-fetch": "^3.3.2",
+    "nodemailer": "^8.0.2",
+    "pg": "^8.20.0",
+    "prisma": "^7.4.2",
+    "rrule": "^2.8.1",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "swagger-autogen": "^2.23.7"
+  }
+}
